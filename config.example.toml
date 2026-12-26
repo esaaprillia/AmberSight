@@ -142,7 +142,7 @@ port = 8090
 #                                 # (siren, reboot and delete_events are off unless set to true)
 
 [storage]
-data_dir = "amberdata"
+data_dir = "/var/lib/ambersight/amberdata"
 segment_seconds = 5
 retention_days = 14
 # Size cap for the data folder in MB. 0 = automatic: recordings use what the
